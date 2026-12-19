@@ -34,6 +34,8 @@ pnpm build
 pnpm lint
 ```
 
+The initial Momken CI gate checks the production build. The inherited upstream source currently reports existing ESLint errors; lint cleanup will be handled as a separate code-quality task rather than hidden in the branding change.
+
 Configure the API base URL and public client configuration through the Vite environment variables. Do not place server-side secrets in `VITE_*` variables; they are exposed to the browser bundle.
 
 ## Attribution and license
